@@ -6,7 +6,7 @@
 `(instance The82ndAirborne MilitaryUnit)`
 
 
-## And, Or and Not
+## Classes and subclasses
 
 “The class of all Person(s) is a subclass of the class of all animals.”
 
