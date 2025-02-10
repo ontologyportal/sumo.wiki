@@ -57,10 +57,10 @@ Noon
 (SecondFn 10 (MinuteFn 20 (HoursFn 12 (DayFn 7 (MonthFn March ?X))))) the class of all seconds on 12:20:10 on March 7
 ```
 
-##holdsDuring
+## holdsDuring
 States that something is true at a point or during a period in time. Beyond first order.
 
-If someone is barefoot, then they are not wearing shoes.
+### If someone is barefoot, then they are not wearing shoes.
 ```
 (<=>
   (holdsDuring ?T
@@ -76,7 +76,7 @@ If someone is barefoot, then they are not wearing shoes.
 
 # General Time examples
 
-John kicked the ball on Tuesday.
+### John kicked the ball on Tuesday.
 ```
 (exists (?K ?J ?B ?T)
   (and
@@ -88,7 +88,7 @@ John kicked the ball on Tuesday.
     (during (WhenFn ?K) ?T)))
 ```
 
-Mary graduated on May 5, 2012.
+### Mary graduated on May 5, 2012.
 
 ```
 (exists (?G ?M ?D)
@@ -102,7 +102,7 @@ Mary graduated on May 5, 2012.
 ```
 
 
-Bill was fired after he robbed the bank.
+### Bill was fired after he robbed the bank.
 ```
 (exists (?H ?F ?R ?B)
   (and
