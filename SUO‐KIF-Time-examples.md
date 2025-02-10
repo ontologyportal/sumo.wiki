@@ -1,5 +1,5 @@
-
-
+# Introduction
+## Time Taxonomy
 ```
 TimeMeasure
      TimePosition
@@ -10,7 +10,8 @@ TimeMeasure
 ...
 ```
 
-TemporalRelation (see James Allen's interval algebra)
+## TemporalRelation 
+(see James Allen's interval algebra)
 ```
 earlier
 meetsTemporally
@@ -22,7 +23,7 @@ equal
 ...
 ```
 
-SpatialRelation
+## SpatialRelation
 ```
 (not (connected ?X ?Y))
 meetsSpatially
@@ -31,7 +32,7 @@ contains
 ...
 ```
 
-Points
+## Points in time
 ```
 before
 beforeOrEqual
@@ -44,10 +45,11 @@ Noon
 ...
 ```
 
+### "Now"
 "Now" has no decontextualized meaning that can be captured in an ontology. It is a "diectic" expression (like "here", "there" etc). This is an instance of a common word that doesn't have an equivalent in an ontology.
 
 
-Calendar
+## Calendar
 ```
 (YearFn 2007) - a class with only one member
 (MonthFn January ?Y) - a class with many members
@@ -72,7 +74,7 @@ If someone is barefoot, then they are not wearing shoes.
              (wears ?A ?S))))))
 ```
 
-## Time examples
+# General Time examples
 
 John kicked the ball on Tuesday.
 ```
