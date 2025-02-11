@@ -74,6 +74,10 @@ States that something is true at a point or during a period in time. Beyond firs
              (wears ?A ?S))))))
 ```
 
+## Limitations
+Date math does not currently exist in SUMO. This is a future improvement.
+
+
 # General Time examples
 
 ### John kicked the ball on Tuesday.
@@ -118,3 +122,30 @@ States that something is true at a point or during a period in time. Beyond firs
       (EndFn (WhenFn ?R))
       (BeginFn (WhenFn ?F)) )))
 ```
+
+### It's cold today.
+This sentence seems simple, but it is full of 'diectics'. The words 'today', and 'cold', are all subjective. For the purposes of this example, which was written on 11 February 2025, the statement is re-written as "On 11 February 2025, some human felt cold."  
+```
+(exists (?D)
+  (and
+    (instance ?D (DayFn 11 (MonthFn February (YearFn 2025))))
+    (attribute ?D FeelingCold)
+    (instance ?H Human)
+    (holdsDuring ?D (attribute ?H FeelingCold))))
+```
+
+
+### Mark was asleep at the wheel Saturday night.
+(exists (?MARK ?DRIVE ?SLEEP ?NIGHT ?SAT)
+  (and
+    (instance ?MARK Human)
+    (names "Mark" ?MARK)
+    (instance ?DRIVE Driving)
+    (agent ?DRIVE ?MARK)
+    (instance ?SLEEP Sleeping)
+    (experiencer ?SLEEP ?MARK)
+    (instance ?SAT Saturday)
+    (instance ?NIGHT NightTime)
+    (during ?NIGHT ?SAT)
+    (during (WhenFn ?DRIVE) ?NIGHT)
+    (during (WhenFn ?SLEEP) (WhenFn ?DRIVE))))
