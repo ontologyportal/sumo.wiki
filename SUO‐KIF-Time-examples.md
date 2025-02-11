@@ -136,6 +136,7 @@ This sentence seems simple, but it is full of 'diectics'. The words 'today', and
 
 
 ### Mark was asleep at the wheel Saturday night.
+```
 (exists (?MARK ?DRIVE ?SLEEP ?NIGHT ?SAT)
   (and
     (instance ?MARK Human)
@@ -149,3 +150,4 @@ This sentence seems simple, but it is full of 'diectics'. The words 'today', and
     (during ?NIGHT ?SAT)
     (during (WhenFn ?DRIVE) ?NIGHT)
     (during (WhenFn ?SLEEP) (WhenFn ?DRIVE))))
+```
