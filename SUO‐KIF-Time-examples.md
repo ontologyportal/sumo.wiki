@@ -151,3 +151,23 @@ This sentence seems simple, but it is full of 'diectics'. The words 'today', and
     (during (WhenFn ?DRIVE) ?NIGHT)
     (during (WhenFn ?SLEEP) (WhenFn ?DRIVE))))
 ```
+
+### John was equidistant from Monterey and Salinas at 3:50pm Tuesday.
+```
+(exists (?J ?M ?S ?L ?TI ?T1 ?U ?N1 ?N2)
+    (and
+        (instance ?J Human)
+        (names ?J "John")
+	(instance ?M City)
+	(names "Monterey" ?M)
+	(instance ?S City)
+	(names "Salinas" ?S)
+	(instance ?L GeographicLocation)
+	(instance ?U UnitOfLength)
+	(equal ?T1 (MinuteFn 50(HourFn 15(DayFn Tuesday))))
+	(holdsDuring ?TI (and (located ?J ?L)
+              (equal
+		(distance ?L ?M (MeasureFn ?N1 ?U))
+		(distance ?L ?S (MeasureFn ?N2 ?U)))))
+    (instance ?TI ?T1)))
+```
