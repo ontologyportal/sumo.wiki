@@ -162,7 +162,7 @@ This sentence seems simple, but it is full of 'diectics'. The words 'today', and
 	(names "Monterey" ?M)
 	(instance ?S City)
 	(names "Salinas" ?S)
-	(instance ?L GeographicLocation)
+	(instance ?L GeographicArea)
 	(instance ?U UnitOfLength)
 	(equal ?T1 (MinuteFn 50(HourFn 15(DayFn Tuesday))))
 	(holdsDuring ?TI (and (located ?J ?L)
