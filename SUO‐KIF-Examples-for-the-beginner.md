@@ -1,4 +1,6 @@
-[Time Examples](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Time-examples)
+# Chapters
+1. [Time Examples](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Time-examples)
+2. [Causality](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Causality)
 
 # Basic Statements
 “The 82nd Airborne is a military unit”
