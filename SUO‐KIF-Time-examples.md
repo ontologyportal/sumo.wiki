@@ -165,9 +165,9 @@ This sentence seems simple, but it is full of 'diectics'. The words 'today', and
 	(instance ?L GeographicArea)
 	(instance ?U UnitOfLength)
 	(equal ?T1 (MinuteFn 50(HourFn 15(DayFn Tuesday))))
+        (instance ?TI ?T1)
 	(holdsDuring ?TI (and (located ?J ?L)
               (equal
 		(distance ?L ?M (MeasureFn ?N1 ?U))
-		(distance ?L ?S (MeasureFn ?N2 ?U)))))
-    (instance ?TI ?T1)))
+		(distance ?L ?S (MeasureFn ?N2 ?U)))))))
 ```
