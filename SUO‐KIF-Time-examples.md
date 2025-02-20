@@ -11,7 +11,7 @@ TimeMeasure
 ```
 
 ## TemporalRelation 
-(see James Allen's interval algebra)
+(see [James Allen's interval algebra](https://en.wikipedia.org/wiki/Allen%27s_interval_algebra))
 ```
 earlier
 meetsTemporally
