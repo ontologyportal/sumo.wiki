@@ -4,5 +4,6 @@
 ## 3. [Causality](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Causality)
 ## 4. [Units and Measures](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Units-and-Measures)
 ## 5. [Spatial Representations (directions, orientation, relations between parts)](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Spatial-Representations-(directions,-orientation,-relations-between-parts))
+## 6. [Formalizing Terms](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Formalizing-Terms)
 
 
