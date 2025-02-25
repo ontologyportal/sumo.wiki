@@ -1,0 +1,22 @@
+# Basic Statements
+“The 82nd Airborne is a military unit”
+
+`(instance The82ndAirborne MilitaryUnit)`
+
+
+## Classes and subclasses
+
+“The class of all Person(s) is a subclass of the class of all animals.”
+
+`(subclass Person Animal)`
+
+***
+
+“Kofi Annan is a human and
+he occupies the position of Secretary General at the United Nations.”
+`
+(and
+ (instance KofiAnnan Human)
+ (occupiesPosition KofiAnnan SecretaryGeneral UnitedNations))`
+
+
