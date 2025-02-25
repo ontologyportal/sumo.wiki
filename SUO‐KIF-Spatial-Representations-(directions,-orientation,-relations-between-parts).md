@@ -33,5 +33,53 @@ BackFn
 part
 ...
 ```
+## Locations
+[partlyLocated](https://sigma.ontologyportal.org:8443/sigma/Browse.jsp?kb=SUMO&lang=EnglishLanguage&flang=SUO-KIF&term=partlyLocated)
+```
+partlyLocated
+  located
+    headquartersOfOrganization
+    onboard
+    postNeighborhood
+  ...
+```
+## Geometric Figures
+[GeometricFigure](https://sigma.ontologyportal.org:8443/sigma/Browse.jsp?kb=SUMO&lang=EnglishLanguage&flang=SUO-KIF&term=GeometricFigure)
+```
+GeometricFigure
+  GeometricPoint
+  OneDimensionalFigure
+    StraightLine
+  TwoDimensionalFigure
+    OpenTwoDimensionalFigure
+      TwoDimensionalAngle
+    ClosedTwoDimensionalFigure
+      Polygon
+  ThreeDimensionalFigure
+    Cone
+    Sphere
+    HemisphereFigure
+```
 
 # General Examples
+## The arrow goes through his skull
+(exists (?MAN ?SKULL ?ARROW)
+  (and
+    (instance ?MAN Man)
+    (instance ?SKULL Skull)
+    (instance ?ARROW ArrowProjectile)
+    (part ?SKULL ?MAN)
+    (penetrates ?ARROW ?SKULL)))
+
+## The two roads meet at Albuquerque
+
+
+## The Pentagon is like a donut
+
+
+
+# See also
+* Holes and Other Superficialities - (Casati & Varzi, 1994)
+* RCC-5 and RC-8 theroies (Randell, Cui
+
+* The 'Egg-Yolk' Representation of Regions with Intedeterminite Boundaries (Cohn & Gotts, 1995)
