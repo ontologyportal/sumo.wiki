@@ -5,6 +5,7 @@
 ## 4. [Units and Measures](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Units-and-Measures)
 ## 5. [Spatial Representations (directions, orientation, relations between parts)](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Spatial-Representations-(directions,-orientation,-relations-between-parts))
 ## 6. [Adjectives and Adverbs](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Adjectives-and-Adverbs)
-## 7. [Putting it all together - Formalizing Terms](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Formalizing-Terms)
+## 7. [Modal logic (beliefs, obligation, possibilities)](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Modal-logic)
+## 8. [Putting it all together - Formalizing Terms](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Formalizing-Terms)
 
 
