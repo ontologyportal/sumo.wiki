@@ -3,8 +3,8 @@
 Three relationships that are used in causality
 
 ```
-(causes Process1 Process2), Process1 is the cause of Process2
-(causesSubclass Process1 Process2), Process1 is frequently the cause of Process2
+(causes Process1 Process2), An instance of Process1 is the cause of an instance of Process2
+(causesSubclass Process1 Process2), Process1 as a class is frequently the cause of Process2 as a class
 (causesProposition Formula1 Formula2), If Formula2 occurred, then Formula1 is the likely cause of Formula2 
 ```
 
