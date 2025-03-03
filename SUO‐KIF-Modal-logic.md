@@ -12,4 +12,42 @@ Since then, Modal logics covers things like:
 * Doxastic Logic (x believes that ...)
 * Epistemic Logic (x knows that ...)
 
-In modal logic, we have a set of worlds and statements can be true in one world and not another.
+In FOL there's only one 'world' In modal logic, we have a set of worlds and statements can be true in one world and not another.
+
+* Necessary of X means that X is true in all worlds
+* Possible of X means that X is true in some world
+
+## modalAttribute
+Relates a Formula to a NormativeAttribute
+
+AlethicAttribute
+  Possibility
+  Necessity
+DeonticAttribute
+  Ally
+  LegislativeBill
+  InternationalLaw
+  Illegal
+  Legal
+  Permission
+  Obligation
+  Law
+  Prohibition
+ProbabilityAttribute
+  Likely
+  Unlikely
+
+# General examples
+
+## John Smith believes that Thomas Edison wrote the book Harry Potter Scorcers Stone
+(believes JohnSmith
+  (authors ThomasEdison HarryPotterSorcerersStone))
+
+## If a device is damaged, then it can't fulfill it's purpose.
+* modalAttribute relates a Formula to a NormativeAttribute
+(=>
+  (and
+    (attribute ?D DevicedDamaged)
+    (hasPurpose ?D ?F))
+  (not
+    (modalAttribute ?F Possibility))))
