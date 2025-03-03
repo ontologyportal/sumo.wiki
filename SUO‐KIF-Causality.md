@@ -1,4 +1,4 @@
-[SUO-KIF for the beginner](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Examples-for-the-beginner)
+[SUO-KIF for the beginner](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-for-the-beginner)
 
 Three relationships that are used in causality
 
@@ -44,6 +44,5 @@ Three relationships that are used in causality
     (causes ?LEAK ?HOUSEDAMAGE)))
 ```
 
-## Heating the water while in Denver to 203 degrees caused it to boil
 
 
