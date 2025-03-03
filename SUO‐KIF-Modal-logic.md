@@ -1,4 +1,4 @@
-[SUO-KIF for the beginner](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Examples-for-the-beginner)
+[SUO-KIF for the beginner](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-for-the-beginner)
 # Introduction
 Credited to Saul Kripke – (Kripke, S. A. A completeness theorem in modal logic. Journal of Symbolic Logic 24, 1 (1959), 1–14.)
 
