@@ -1,4 +1,4 @@
-[SUO-KIF Examples for the Beginner](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-Examples-for-the-beginner)
+[SUO-KIF Examples for the Beginner](https://github.com/ontologyportal/sumo/wiki/SUO%E2%80%90KIF-for-the-beginner)
 # Introduction to formalization of terms
 To formalize a term or concept in SUO-KIF in preparation for adding it to SUMO, do the following:
 1. Choose a good unique term name for the concept.
