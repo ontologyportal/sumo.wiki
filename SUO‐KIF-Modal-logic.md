@@ -40,14 +40,18 @@ ProbabilityAttribute
 # General examples
 
 ## John Smith believes that Thomas Edison wrote the book Harry Potter Scorcers Stone
+```
 (believes JohnSmith
   (authors ThomasEdison HarryPotterSorcerersStone))
+```
 
 ## If a device is damaged, then it can't fulfill it's purpose.
 * modalAttribute relates a Formula to a NormativeAttribute
+```
 (=>
   (and
     (attribute ?D DevicedDamaged)
     (hasPurpose ?D ?F))
   (not
     (modalAttribute ?F Possibility))))
+```
