@@ -10,6 +10,12 @@ To refer to a specific entity, then use `instance`.
 
 `(instance Fido Dog)`
 
+It is important to understand that ``Fido`` is just a label. If you wanted to explicitly say that the dog is named fido, then add the statement:
+
+`(names "Fido" Fido)`
+
+If we had more than one dog named Fido, then we would have some unique label, like Fido1 and Fido2, but both could have the same name.
+
 
 ## Classes and subclasses
 When referring to a class of entities, not individually, use `subclass`
@@ -24,15 +30,35 @@ When referring to a class of entities, not individually, use `subclass`
 `(subclass Bear Mammal)`
 
 
-***
+## Logic operations (and, or, not)
 
-“Kofi Annan is a human and
+["I am not a cat"](https://www.youtube.com/watch?v=lGOofzZOyl8)
+
+```
+(not 
+  (instance Me Cat))
+```
+
+“Kofi Annan is a human **and**
 he occupies the position of Secretary General at the United Nations.”
 ```
 (and
  (instance KofiAnnan Human)
  (occupiesPosition KofiAnnan SecretaryGeneral UnitedNations))
 ```
+
+**or** is an inclusive or, meaning one or both of the operators are true.
+
+"Alan is a student or a teacher (or both)"
+```
+(or
+   (attribute Alan Student)
+   (attribute Alan Teacher))
+```
+
+As an aside, we use the `attribute`
+Note, there is no exclusive or natively in SUO-KIF (xor). To create an exclusive or, use the logic relation (a or b) and (not (a and b))
+
 
 
 # Implications
