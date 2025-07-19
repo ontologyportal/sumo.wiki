@@ -56,7 +56,9 @@ he occupies the position of Secretary General at the United Nations.”
    (attribute Alan Teacher))
 ```
 
-As an aside, we use the `attribute`
+As an aside, we use the `attribute` relation not `instance`. This is because `Student` and `Teacher` are roles that a person can have. Alan would be defined as `(instance Alan Human)` elsewhere.
+
+
 Note, there is no exclusive or natively in SUO-KIF (xor). To create an exclusive or, use the logic relation (a or b) and (not (a and b))
 
 
