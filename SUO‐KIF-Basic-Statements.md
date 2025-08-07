@@ -102,3 +102,43 @@ The full SUO-KIF would be
    (instance ?H Man)
    (attribute ?H Mortal))
 ```
+
+
+# Predicates, Propositions, and Atoms, oh my!
+The terms Predicate, Proposition, and Atom can be confusing. Adding to the confusion, the terminology is not standard across the field. For SUMO this is how the terms are defined:
+
+> **Proposition** - A logic formula that is either true, or false.
+
+> **Predicate** - A symbol that represents a property or a relation.
+
+> **Atom** - A constant, a variable, or a function. They do not have a truth value.
+
+For example, consider the relation father:
+
+```
+(father DarthVadar Luke)
+```
+
+In this example, the predicate is ```father```, the atoms are ```DarthVadar``` and ```Luke```, both of which are constant. Neither constant has a truth value. It doesn't make sense to say that ```Luke``` is True or False. The entire formula ```(father DarthVadar Luke)``` has a truth value, and is a proposition. In this case the formula is ****SPOILER****.
+
+Functions return atoms, NOT proposition. For example, consider ```(SquareFn ?Number)```. This takes in a single number and returns its square. Now consider ```(even ?Number)```, which is true if the variable ?Number is even, and false if it is odd. ```SquareFn``` returns a number, which is neither true or false. ```even``` is true if the number is false.
+
+```
+(even 9) is false
+(even 4) is true
+
+(SquareFn 3) is the same as 9.
+(SquareFn 2) is the same as 4. They are both atoms.
+
+(even 9) is the same as (even (SquareFn 3))
+(even 4) is the same as (even (SquareFn 2))
+
+(even (SquareFn 3)) is false
+(even (SquareFn 2)) is true
+```
+
+
+
+
+
+
