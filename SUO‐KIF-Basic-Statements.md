@@ -76,7 +76,7 @@ Translating to pseudocode:
     <Pigs fly> 
     <My girlfriend will marry me>)
 ```
-In these examples, <McDonalds is open> and <Pigs fly> are called the **ANTECEDENT**. The propositions <McDonalds is selling hamburgers> and <My girlfriend will marry me> are called **CONSEQUENT**.
+In these examples, `<McDonalds is open>` and `<Pigs fly>` are called the **ANTECEDENT**. The propositions `<McDonalds is selling hamburgers>` and `<My girlfriend will marry me>` are called **CONSEQUENT**.
 
 
 Sometimes it is not as obvious that there is a sentence contains an implication. Rephrasing can help. For example,
