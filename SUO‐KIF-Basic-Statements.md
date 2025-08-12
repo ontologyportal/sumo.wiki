@@ -34,7 +34,7 @@ and
 (forall (?D)
   (instance ?D Dog)
 ```
-are equivalent statements. These statements means that EVERYTHING is a Dog. To say there exists a dog:
+are equivalent statements. These statements means that EVERYTHING is a Dog (every house, car, supernova ... everything is a Dog). To say there exists a dog:
 
 ```
 (exists (?D)
