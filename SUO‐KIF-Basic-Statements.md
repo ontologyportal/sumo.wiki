@@ -16,6 +16,42 @@ It is important to understand that ``Fido`` is just a label. If you wanted to ex
 
 If we had more than one dog named Fido, then we would have some unique label, like Fido1 and Fido2, but both could have the same name.
 
+### Variables
+Variables are preceded with a '?' character. In the following statement,
+
+`(instance ?MY_VARIABLE Dog)`
+
+the term ?MY_VARIABLE is a variable. By convention, variables are all capitals.
+
+## Quantifiers
+In SUO-KIF, the universal quantifier is **forall** and the existential quantifier is **exists**. If there is no existential quantifier on a variable, then the universal quantifier is assumed. Thus,
+
+`(instance ?D Dog)`
+
+and
+
+```
+(forall (?D)
+  (instance ?D Dog)
+```
+are equivalent statements. These statements means that EVERYTHING is a Dog. To say there exists a dog:
+
+```
+(exists (?D)
+  (instance ?D Dog)
+```
+
+If there are more than one quantifier, then they are listed without commas, in any order. To say that "There is a dog named Fido and a dog named Roger.":
+
+```
+(exists (?FIDO ?ROGER)
+  (and
+    (instance ?FIDO Dog)
+    (names "Fido" ?FIDO)
+    (instance ?ROGER Dog)
+    (names "Roger" "ROGER)))
+```
+
 
 ## Classes and subclasses
 When referring to a class of entities, not individually, use `subclass`
