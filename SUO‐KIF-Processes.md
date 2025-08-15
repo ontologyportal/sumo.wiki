@@ -28,4 +28,17 @@ The entities that interact with the event are connected to the event through the
   (instrument DeathOfCeasar Knife))
 ```
 
+## John kicked the ball
+Here there are three entities: **John**, **Ball**, and **Kicking**. The event is kicking. We tie the other entities to the event through case roles.
+
+```
+(exists (?J ?B ?K)
+  (and
+    (instance ?K Kicking)
+    (instance ?J Human)
+    (name "John" ?J)
+    (instance ?B Ball)
+    (agent ?K ?J)
+    (patient ?K ?B)
+```
 
