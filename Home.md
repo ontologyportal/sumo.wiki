@@ -1,6 +1,6 @@
 # Welcome to SUMO
 
-[A browsable version of SUMO](https://sigma.ontologyportal.org:8443/sigma/Browse.jsp?kb=SUMO)
+[Browse SUMO](https://sigma.ontologyportal.org:8443/sigma/Browse.jsp?kb=SUMO)
 
 [SUO-KIF manual](https://github.com/ontologyportal/sigmakee/blob/master/suo-kif.pdf)
 
