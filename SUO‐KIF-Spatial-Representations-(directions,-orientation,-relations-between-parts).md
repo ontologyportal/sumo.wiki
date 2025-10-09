@@ -82,7 +82,7 @@ GeometricFigure
     (instance ?J TransitwayJunction)
     (connects ?J ?R1 ?R2)
     (instance ?C City)
-    (names "Albaquerque" ?C)
+    (names "Albuquerque" ?C)
     (located ?J ?C)))
 ```
 
